@@ -42,13 +42,6 @@ This project is a Streamlit-based application for detecting helmets, bikes, and 
 
   You can pause, resume, and navigate through the video using the app's interface. Observe the real-time results as the video plays.
   
-# File Structure
-
-* source.py: The main Streamlit app code for helmet, bike, and number plate detection and recognition.
-* requirements.txt: A list of required Python packages and their versions.
-* yolov3-custom_7000.weights: YOLOv3 custom-trained weights for object detection.
-* yolov3-custom.cfg: YOLOv3 custom model configuration file.
-* helmet-nonhelmet_cnn.h5: Helmet detection CNN model weights.
 
   # ScreenShots
   <img width="1729" height="812" alt="Screenshot 2025-08-20 202609" src="https://github.com/user-attachments/assets/c43a73f4-d5f1-4158-859f-00c9a8b46d3a" />
@@ -56,10 +49,3 @@ This project is a Streamlit-based application for detecting helmets, bikes, and 
   <img width="1528" height="690" alt="Screenshot 2025-08-20 202642" src="https://github.com/user-attachments/assets/97d89ab3-d9d0-401e-bf21-83d987c45fd9" />
 
 
-# Acknowledgements
-* This project uses YOLOv3 for object detection.
-  
-* The helmet detection model is a CNN-based model used for detecting helmets on bike riders.Number plate recognition is performed in real-time to identify and display number plates.
-* Special thanks to the Streamlit community for creating an easy-to-use web framework for data science applications. Visit Streamlit's official website for more information.
-  
-Feel free to customize and extend this project to suit your specific needs or explore other object detection and recognition tasks using Streamlit.
